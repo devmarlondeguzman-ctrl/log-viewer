@@ -4,14 +4,15 @@
 2. Create the database / Env
 
    download .sql and .env here - https://drive.google.com/drive/folders/1Ema9llU7AbOJyxVCm45M2RnwtSxy8MNR?usp=sharing
+
    configure .env if needed
 
-3. Project root folder, Install packages and start the app:
+4. Project root folder, Install packages and start the app:
 
    ```powershell
    npm install
    npm run dev
    ```
    
-4. Open http://localhost:3000 
+5. Open http://localhost:3000 
 
