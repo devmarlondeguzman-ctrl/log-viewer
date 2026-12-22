@@ -16,5 +16,5 @@
    npm run dev
    ```
    
-6. Open http://localhost:<port> 
+6. Open http://localhost:-port
 
